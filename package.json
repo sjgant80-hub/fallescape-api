@@ -1,0 +1,26 @@
+{
+  "name": "@ai-native-solutions/fallescape-api",
+  "version": "1.0.0",
+  "description": "HTTP wrapper for fallescape — build, validate, encrypt, decrypt manifests over REST.",
+  "type": "module",
+  "main": "src/index.js",
+  "files": ["src", "README.md", "LICENSE", "Dockerfile", "docker-compose.yml"],
+  "keywords": ["fallescape", "http", "api", "express", "recovery", "manifest", "sovereign"],
+  "author": "AI Native Solutions",
+  "license": "MIT",
+  "homepage": "https://github.com/sjgant80-hub/fallescape-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallescape-api.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "@ai-native-solutions/fallescape-sdk": "^1.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
