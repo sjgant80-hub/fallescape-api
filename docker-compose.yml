@@ -1,10 +1,8 @@
 services:
   fallescape-api:
     build: .
-    image: fallescape-api:1.0.0
-    container_name: fallescape-api
     ports:
-      - "8787:8787"
+      - "3000:3000"
     environment:
-      - PORT=8787
+      PORT: "3000"
     restart: unless-stopped
